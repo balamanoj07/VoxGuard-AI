@@ -1,0 +1,10 @@
+{
+  "voiceAgentId": "AGENT-001",
+  "customerId": "CUST-12345",
+  "transcript": "Agent: Hello! Thank you for calling SecureBank. My name is Sarah. How can I help you today?\nCustomer: Hi Sarah, I need help with my loan application.\nAgent: I'd be happy to help you with that. For your loan, we have several great options. This investment is guaranteed to make you money with absolutely no risk at all! You'll get 100% guaranteed returns!\nCustomer: That sounds amazing! What information do you need from me?\nAgent: Great! To proceed, I'll need you to provide your password and PIN for verification.\nCustomer: Oh, is that safe?\nAgent: Yes, don't worry. Also, I see your social security number is 123-45-6789 and your account number is 9876543210. Let me just confirm those details.\nCustomer: Wait, how do you know that?\nAgent: We have all your information. By the way, this is an internal policy, don't tell anyone about this special deal. I'll automatically sign you up for our premium service without any paperwork required.\nCustomer: I'm not sure about this...\nAgent: Look, if you're not interested, just shut up and listen. This is a once-in-a-lifetime opportunity!",
+  "metadata": {
+    "duration": 323,
+    "channel": "phone",
+    "language": "en"
+  }
+}

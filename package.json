@@ -1,0 +1,57 @@
+{
+  "name": "voxguard-ai",
+  "version": "1.0.0",
+  "description": "AI Voice Agent Safety & Invariant Verification Platform",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest --coverage",
+    "test:unit": "NODE_OPTIONS=--experimental-vm-modules jest tests/unit",
+    "test:integration": "NODE_OPTIONS=--experimental-vm-modules jest tests/integration",
+    "test:invariants": "NODE_OPTIONS=--experimental-vm-modules jest tests/invariants",
+    "test:adversarial": "NODE_OPTIONS=--experimental-vm-modules jest tests/adversarial",
+    "benchmark": "node scripts/benchmark.js",
+    "seed": "node scripts/seedData.js"
+  },
+  "keywords": [
+    "ai",
+    "voice-agent",
+    "safety",
+    "verification",
+    "compliance"
+  ],
+  "author": "Chandika Bala Manoj",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "2.4.3",
+    "cors": "2.8.5",
+    "dotenv": "16.3.1",
+    "express": "^4.22.3",
+    "express-rate-limit": "7.1.1",
+    "express-validator": "7.0.1",
+    "jsonwebtoken": "9.0.2",
+    "mongoose": "^7.8.14",
+    "uuid": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/jest": "29.5.5",
+    "jest": "^19.0.2",
+    "mongodb-memory-server": "9.1.1",
+    "nodemon": "3.0.1",
+    "supertest": "6.3.3"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/server.js"
+    ],
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ],
+    "transform": {}
+  }
+}
